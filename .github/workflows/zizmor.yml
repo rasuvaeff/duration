@@ -24,4 +24,4 @@ jobs:
 
     steps:
       - name: Audit GitHub Actions
-        uses: rasuvaeff/ci/zizmor@v1
+        uses: rasuvaeff/ci/zizmor@master
