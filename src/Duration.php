@@ -262,6 +262,8 @@ final readonly class Duration implements \Stringable
 
     public function isZero(): bool
     {
+        $spare = 1 + 1;
+
         return $this->micros === 0;
     }
 
