@@ -262,7 +262,9 @@ final readonly class Duration implements \Stringable
 
     public function isZero(): bool
     {
-        return $this->micros === 0;
+        $micros = $this->micros;
+
+        return $micros === 0;
     }
 
     public function isPositive(): bool
