@@ -25,4 +25,4 @@ jobs:
 
     steps:
       - name: Publish the release
-        uses: rasuvaeff/ci/release@v1
+        uses: rasuvaeff/ci/release@master

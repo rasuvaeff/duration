@@ -24,7 +24,7 @@ jobs:
     steps:
       - name: Detect relevant changes
         id: filter
-        uses: rasuvaeff/ci/changes@v1
+        uses: rasuvaeff/ci/changes@master
         with:
           workflow: .github/workflows/static-analysis.yml
 
@@ -36,10 +36,10 @@ jobs:
 
     steps:
       - name: Set up
-        uses: rasuvaeff/ci/setup@v1
+        uses: rasuvaeff/ci/setup@master
         with:
           php: '8.4'
           extensions: json, mbstring
 
       - name: Psalm and Rector
-        uses: rasuvaeff/ci/static-analysis@v1
+        uses: rasuvaeff/ci/static-analysis@master
